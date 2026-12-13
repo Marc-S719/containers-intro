@@ -1,0 +1,13 @@
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: flask/Dockerfile
+    ports:
+      - "5001:5001"
+    depends_on:
+      - redis-db
+  redis-db:
+    build: ./redis/
+    

@@ -1,0 +1,4 @@
+# DOCKERFILE FOR REDIS
+
+FROM redis:alpine3.16
+
